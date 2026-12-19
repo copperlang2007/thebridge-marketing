@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — theBRIDGE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { forest: '#1A3C34', cream: '#F5F0E6', gold: '#C5A46E' }, fontFamily: { heading: ['Playfair Display', 'serif'], body: ['Inter', 'sans-serif'] } } } }
+  </script>
+  <style> body { background: #F5F0E6; color: #1A3C34; } .card { border-radius: 22px; } </style>
+</head>
+<body class="font-body">
+  <header class="sticky top-0 z-50 bg-cream/90 backdrop-blur-md border-b border-forest/10">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <span class="font-heading text-xl">theBRIDGE</span>
+      </a>
+      <a href="contact.html" class="bg-gold text-forest px-5 py-2.5 rounded-full text-sm font-medium">Schedule a Conversation</a>
+    </div>
+  </header>
+  <main class="max-w-4xl mx-auto px-6 py-20">
+    <h1 class="font-heading text-5xl mb-8">Built by operators, for operators</h1>
+    <p class="text-lg leading-relaxed mb-4">theBRIDGE exists because custom engineering work should not die when the project ends. Every engagement should leave behind productized assets, measurable outcomes, and institutional memory that compounds.</p>
+    <p class="text-lg leading-relaxed mb-8">We built the system we wished existed: a thin orchestrator, durable Temporal workflows, and a master data flywheel that turns delivery into defensibility.</p>
+    <a href="contact.html" class="inline-block bg-gold text-forest px-8 py-4 rounded-full font-medium">Start a conversation</a>
+  </main>
+</body>
+</html>
